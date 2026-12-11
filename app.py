@@ -1,4 +1,4 @@
-
+﻿
 from flask import Flask, jsonify
 
 app = Flask(__name__)
@@ -49,7 +49,7 @@ def home():
                 <li>Rahul - Information Science</li>
                 <li>Priya - Electronics</li>
             </ul>
-            <p>Application Status: Running Successfully</p>
+            <p>Application Status: Running Successfully (v1.1 - Auto-Deployed via CI/CD)</p>
             <a href="/health">Check Application Health</a>
         </div>
     </body>
