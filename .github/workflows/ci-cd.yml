@@ -1,5 +1,4 @@
-
-name: Student DevOps CI Pipeline
+﻿name: Student DevOps CI Pipeline
 
 on:
   push:
